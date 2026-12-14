@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f8fafc; color: #0f172a; }
+header.top { padding: 14px 24px; background: #0f172a; color: #fff; }
+header.top a { color: #fff; text-decoration: none; font-weight: 600; }
+main { max-width: 720px; margin: 32px auto; padding: 0 16px; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; margin-bottom: 16px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+button, .btn { padding: 10px 18px; border: 0; border-radius: 8px; background: #0284c7; color: #fff; font-size: 15px; cursor: pointer; text-decoration: none; display: inline-block; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+button.secondary, .btn.secondary { background: #e2e8f0; color: #0f172a; }
+input, select { padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.paid { background: #d1fae5; color: #065f46; } .pending { background: #fef3c7; color: #92400e; }
+.failed { background: #fee2e2; color: #991b1b; } .cancelled, .expired { background: #e2e8f0; color: #334155; }
+.state { text-align: center; padding: 8px 0; } .state h2 { margin: 8px 0; }
+.big { font-size: 48px; margin: 0; }
+.muted { color: #64748b; font-size: 14px; }
